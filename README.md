@@ -12,6 +12,7 @@
 | [drone-nav](https://github.com/Qxy661/drone-nav) | 自主导航与路径规划 | A*/RRT* + DWA + ROS2 | 完成 |
 | [drone-vision](https://github.com/Qxy661/drone-vision) | 视觉目标跟踪 | YOLOv8 + 卡尔曼滤波 + PID | 完成 |
 | [drone-landing](https://github.com/Qxy661/drone-landing) | 精准视觉降落 | ArUco + PnP + 级联PID | 完成 |
+| [drone-slam](https://github.com/Qxy661/drone-slam) | 自主探索建图 | 占据栅格 + 前沿点探索 + A* | 完成 |
 
 ---
 
@@ -82,7 +83,8 @@
 | drone-nav | 7 | ~1,300 | 4 | 31 |
 | drone-vision | 7 | ~1,500 | 4 | 22 |
 | drone-landing | 5 | ~1,100 | 3 | 18 |
-| **合计** | **26** | **~5,200** | **16** | **121** |
+| drone-slam | 7 | ~1,400 | 3 | 39 |
+| **合计** | **33** | **~6,600** | **19** | **160** |
 
 ---
 
